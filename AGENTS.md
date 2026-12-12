@@ -789,7 +789,7 @@ Then read the latest milestone or finding artifact relevant to the task.
 
 ## Inbound handoff intake (UO layer)
 
-The generic terminal `-TBI` feed-obligation overlay, feed/ingestion boundary, filename-resolution, and disposition mechanics are owned by the shared §Inbound Handoff TBI Marker. Two UO-local specifics extend it.
+For the generic terminal `-TBI` feed-obligation overlay, feed/ingestion boundary, filename resolution and disposition, start at §Inbound Handoff TBI Marker in this file. Follow its verification and retrieval instructions for the same section of the checkout-local `protocol/procedures/handoffs-and-transcripts.md`. Two UO-local specifics extend these rules.
 
 The exact intake destination for routed inbound handoff memos is the current intent-inbox path declared by `urban-observatory-EXTERNAL/_INDEX-urban-observatory-ASK.md`. Do not hard-code or infer a different path from historical records.
 
