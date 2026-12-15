@@ -29,7 +29,7 @@ Implementation intelligence is explicitly *not*:
 - **Optimization.** The method does not propose a "best" solution. It interprets implementation conditions; surfacing intervention candidates is a downstream, non-prescriptive function, not an optimization claim.
 - **Authoritative judgment.** The method does not determine feasibility, compliance, or legal status. Outputs are advisory and are framed in interpretive language (implementation sensitivity, emerging risk indicators, feasibility uncertainty), not deterministic claims.
 - **Document retrieval.** The method does not return relevant documents in response to queries. It synthesizes across documents to produce coherent interpretations that no single document contains.
-- **A replacement for planners or planning departments.** The method supports professional judgment by reducing the cost of continuous synthesis. It does not replace it.
+- **A replacement for planners or planning departments.** The method aims to support professional judgment. The hypothesis is that it reduces the time planners spend synthesizing evidence as conditions change.
 
 ## Core moves
 
@@ -41,7 +41,7 @@ The method maintains an interpretive view that updates as new documents, signals
 
 ### 2. Synthesis of fragmented documents
 
-The method reads across documents that no single planning workflow currently connects — plans, environmental reviews, agendas, permits, progress reports, capital plans, funding records, policy documents — and produces interpretations that synthesize signals from many sources. Each interpretation carries its source provenance.
+The method is designed to bring together signals from plans, environmental reviews, agendas, permits, progress reports, capital plans, funding records, and policy documents to interpret how a commitment is progressing. Each interpretation carries its source provenance.
 
 ### 3. Contradiction and drift detection
 
