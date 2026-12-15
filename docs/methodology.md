@@ -2,7 +2,7 @@
 
 This document describes the proposed method [`urban-observatory`](../README.md) is being developed to test, and what its method does *not* do.
 
-The methodology is method-first and public-data-only. It is designed to produce written interpretations with explicit uncertainty, traceable provenance, and modest claims. It applies the same evidence standards to evidence of progress and evidence of delay, and to supporting and weakening evidence alike. A first site-abstracted worked pattern now demonstrates the method on one real case (see [`method-appendix-worked-pattern.md`](method-appendix-worked-pattern.md)); beyond it, no datasets, notebooks, or named-site analyses have been produced, and this document describes the method as a working hypothesis still being tested by concrete prototype work.
+The methodology is method-first and public-data-only. It is designed to produce written interpretations with explicit uncertainty, traceable provenance, and modest claims. It applies the same evidence standards to evidence of progress and evidence of delay, and to supporting and weakening evidence alike. A first site-abstracted worked pattern now demonstrates the method on one real case (see [`method-appendix-worked-pattern.md`](method-appendix-worked-pattern.md)). This repository contains no datasets, notebooks, or named-site analyses. The method remains a working hypothesis under test in the prototype.
 
 ## Public-data only
 
@@ -24,7 +24,7 @@ The form is **memo-like, not chart-like**. Charts and maps may support interpret
 
 ## Synthesis of fragmented documents
 
-The method's value sits in reading across documents that no single workflow currently connects. Examples of documents whose signals are typically siloed in practice:
+The method is designed to connect evidence across documents. Examples of documents whose signals are typically siloed in practice:
 
 - planning documents (general plans, area plans, element documents)
 - environmental review materials
