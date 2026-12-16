@@ -22,14 +22,14 @@ The workflow rules apply regardless of which agent does the executing. Rules liv
 - **[`AGENTS.md`](../AGENTS.md)** = workflow rules
 - **Grounding note** (external) = intent, audience, philosophy, foundational premises, durable loose threads
 - **Per-conversation memory** (operator-side) = ephemeral session state; not durable
-- `[public-data sources and document collections used as evidence inputs — to be enumerated as the data model takes shape]`
+- **Public evidence.** The [source inventory](source-inventory.md) describes candidate datasets and documents. The [source strategy](source-strategy.md) explains how to prioritize them. Each finding cites the records it uses.
 
 ## Artifact Model
 
 - repo-local execution files: [`AGENTS.md`](../AGENTS.md), [`CLAUDE.md`](../CLAUDE.md), [`LICENSE`](../LICENSE)
 - repo docs: [`README.md`](../README.md), `docs/architecture.md` (this file), [`docs/project-scope.md`](project-scope.md), [`docs/implementation-intelligence.md`](implementation-intelligence.md), [`docs/methodology.md`](methodology.md), [`docs/v0-scope.md`](v0-scope.md), [`docs/object-model.md`](object-model.md), [`docs/source-strategy.md`](source-strategy.md), [`docs/source-inventory.md`](source-inventory.md), [`docs/data-dictionary.md`](data-dictionary.md), [`docs/report-outline.md`](report-outline.md), [`docs/method-appendix-worked-pattern.md`](method-appendix-worked-pattern.md)
 - external context: grounding note at `urban-observatory-EXTERNAL/urban-observatory_grounding-note.md` (operator-side **root-canonical**). The operator surface is plane-separated: routed inbound instances and standing invocable carriers occupy distinct planes, both resolved through `_INDEX-urban-observatory-ASK.md`. Neither plane is the durable canonical.
-- a site-abstracted worked-pattern method appendix ([`method-appendix-worked-pattern.md`](method-appendix-worked-pattern.md)) now exists, demonstrating the interpretive chain on one real case (the named instance is held operator-side). Further artifact classes (schemas, sample datasets, analysis notebooks, report artifacts, named-site examples) do not yet exist; they are candidate later phases that depend on decisions that have not been made.
+- The [worked example](method-appendix-worked-pattern.md) demonstrates the method on one real case and withholds the site’s identity. The [v0 scope](v0-scope.md) covers San Francisco citywide. Future schemas, sample datasets, analysis notebooks and reports depend on the choice of datasets and the depth of analysis. Publishing named examples would require separate approval.
 
 ## How The Pieces Relate
 
@@ -60,4 +60,4 @@ Evidence quality, provenance, and uncertainty are first-class properties of any 
 ## Ownership Notes
 
 - local source of truth: repo-local files — this doc, [`AGENTS.md`](../AGENTS.md), [`README.md`](../README.md), [`docs/project-scope.md`](project-scope.md), [`docs/implementation-intelligence.md`](implementation-intelligence.md), [`docs/methodology.md`](methodology.md), [`docs/v0-scope.md`](v0-scope.md), [`docs/object-model.md`](object-model.md), [`docs/source-strategy.md`](source-strategy.md), [`docs/source-inventory.md`](source-inventory.md), [`docs/data-dictionary.md`](data-dictionary.md), [`docs/report-outline.md`](report-outline.md), [`docs/method-appendix-worked-pattern.md`](method-appendix-worked-pattern.md).
-- external dependencies or governing artifacts: external grounding note for source-of-intent context; public-data sources to be enumerated as the data model takes shape.
+- The external grounding note holds intent and context. The [source inventory](source-inventory.md) identifies the seven housing and planning source categories used in v0. The [source strategy](source-strategy.md) guides further selection.

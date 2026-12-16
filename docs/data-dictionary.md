@@ -134,16 +134,16 @@ The ontology should not force per-site framing on aggregate strategies. A reside
 
 **Purpose:** the interpretive synthesis produced by comparing one or more assumptions against implementation signals. A finding is what the project publishes; everything upstream (assumptions, signals, supporting objects) is the apparatus that produces the finding.
 
-**Candidate structure** (mirrored from [`object-model.md`](object-model.md)):
+**Candidate structure** (based on [`object-model.md`](object-model.md)):
 
 ```text
 Assumption being tested:
 Relevant object(s):
-Observed signals:
-Interpretation:
-Direction: supports / weakens / contradicts / uncertain
+Observed signals: identify each signal and the assumption it bears on
+Direction for each signal: supports / weakens / contradicts / uncertain
+Interpretation: explain the row assessments together, including any divergence
 Confidence: low / medium / high (with basis)
-Possible intervention candidates:
+Possible intervention candidates (optional):
 Sources:
 ```
 
@@ -410,17 +410,17 @@ APR / pipeline / production reporting defines counts, categories, statuses, and 
 For documenting a reported category and the assumptions behind it, the following candidate planning pattern can be used:
 
 ```text
-Reported category:
-Counting rule:
-Source:
-Explicit assumption:
-Implied implementation assumption (analyst-defined):
-Signals needed to test it:
-Possible interpretation:
-Confidence:
+Reported category: use the source’s term
+Counting rule: cite the documented rule
+Source: identify the document or dataset, location and retrieval date
+Explicit assumption: cite the source’s statement or record “none located”
+Implied implementation assumption (analyst-defined): state what Urban Observatory infers
+Signals needed to test it: describe Urban Observatory’s proposed test and cite observations separately
+Possible interpretation: give Urban Observatory’s reading of the evidence
+Confidence: give Urban Observatory’s assessment and its basis
 ```
 
-This is a candidate planning pattern, not a final schema. The first six rows map cleanly to fields and definitions present in source datasets and HCD forms. The "Implied implementation assumption" row is **analyst-defined** and is *not* attributed to the city or to HCD — Urban Observatory's role is to articulate what an implementation reading of the reported category would test, then to look for the signals.
+The crosswalk remains a candidate planning tool. Attribute an assumption to the City or HCD only when that agency states it.
 
 ## Confidence and provenance
 
