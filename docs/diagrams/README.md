@@ -11,8 +11,8 @@ trust the prose.
 
 ## The trifecta (three diagrams, not four)
 
-Following the axis-separation lesson (see [asset-pipeline-ASK](https://github.com/apexSolarKiss/asset-pipeline-ASK)'s
-[`docs/layer-disambiguation-note-v1.md`](https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layer-disambiguation-note-v1.md)), these are **different artifacts on
+Following the axis-separation lesson (see [pipeline](https://github.com/apexSolarKiss/pipeline)'s
+[`docs/layer-disambiguation-note-v1.md`](https://github.com/apexSolarKiss/pipeline/blob/main/docs/layer-disambiguation-note-v1.md)), these are **different artifacts on
 different meta-axes** — not four views of one picture. Each is fixed by two
 orthogonal questions: *what is it slicing* (the whole repo, or one conceptual
 axis) and *structure or state*.

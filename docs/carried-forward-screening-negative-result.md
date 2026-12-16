@@ -21,15 +21,15 @@ The universe was the inventory's opportunity sites at or above a minimum capacit
 
 ## Result
 
-**The screening did not find a defensible carried-forward drift pattern.** Classified on public data and compared against the fresh-site baseline, the screening did not support a worse-than-baseline carried-forward pattern.
+**The corrected screening found no defensible pattern of greater implementation drift among carried-forward sites than among newly listed sites in the same inventory and capacity range.**
 
-This is stated narrowly and deliberately. The result is: *a classifier-first screening did not surface a defensible drift pattern.* It is **not** a positive conclusion that carried-forward sites are fine, not at risk, or certain to deliver. Individual sites may still face real implementation constraints; this test was not designed to clear them, and does not.
+The screening classified each site on its own evidence before comparing carried-forward sites with newly listed sites in the same inventory and capacity range. The comparison leaves open whether any individual site will deliver.
 
 Site-level classifications and any prioritized follow-up list are held as operator-side working material and are not published here. Precise cohort distributions are likewise held; this note is centered on the null result and the discipline that produced it, not on provisional numbers.
 
 ## Why a negative result is reported
 
-A disciplined method declines claims the evidence does not support — including dramatic ones. The value of running this test and reporting its null result is that it **prevents over-narration**: it stops a handful of vivid individual cases from being assembled into a citywide "drift" story the data does not establish. Reporting the absence of a pattern is as much a contribution as reporting one would be. It is not, however, evidence that no risk exists — only that *this screening, on this evidence, did not find a population pattern*.
+A few sites with visible delays can suggest a citywide trend. In this inventory, the comparison with newly listed sites of similar capacity did not support a claim of greater implementation drift among carried-forward sites.
 
 ## Source lineage
 
@@ -51,7 +51,7 @@ All records are public and retrievable. Each carries a **retrieval date**; condi
 - **No exhaustive off-record pass.** The screening did not run a full owner/developer and off-dataset reconciliation across every site; that reconciliation is reserved for any individual site that would be carried forward into a finding.
 - **No public claim about any individual site** is made or implied by this note.
 - **Build correction.** An initial query-path error in one dataset was identified and corrected before the screening result was finalized; the result reported here reflects the corrected run.
-- **Null is not positive.** The absence of a defensible pattern is not a conclusion that carried-forward sites are without risk.
+- **Limits of the result.** This comparison cannot establish that the groups are equivalent or that any site is free of risk.
 
 ## See also
 
