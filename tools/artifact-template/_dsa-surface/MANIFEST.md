@@ -6,11 +6,11 @@ Generated snapshot. Do not hand-edit. Refreshed only by the procedure in
 | Field | Value |
 | --- | --- |
 | upstream | https://github.com/apexSolarKiss/design-system-ASK.git |
-| commit | `89397df24550bd5c7f1d64d1c8a8b46143c0219f` |
-| short | `89397df` |
-| commit date | `2026-11-25 19:25:16 -0800` |
-| commit subject | `feat: approved fill inks + traffic-light semantic coherence (Spectral v2.0, Evidence v0.5, Criterion v0.3, Review v0.4) (#237)` |
-| synced at | `2026-11-25` |
+| commit | `633c187df3715e1d226a400175817da6728a50c7` |
+| short | `633c187` |
+| commit date | `2026-12-17 11:33:20 -0800` |
+| commit subject | `Merge pull request #279 from apexSolarKiss/codex/surface-shell-deep-navigation-wrap` |
+| synced at | `2026-12-18` |
 | consuming project | `urban-observatory` |
 | files copied | `surface-panel.css`, `surface-text-link.css`, `surface-document.css`, `surface-treatments.css`, `spectral-state.css`, `evidence-state.css`, `review-semantics.css` |
 | surface-panel.css sha256 | `883e24ac5407a4fe24f9149b0d8964a06995cc88b6b6150b1a1bdfd9aee2976e` |
@@ -19,11 +19,16 @@ Generated snapshot. Do not hand-edit. Refreshed only by the procedure in
 | surface-treatments.css sha256 | `03bb8b36c5f058d8783442cc1ea499b0076892ca27047d80f2a1ccd99a56f6ba` |
 | spectral-state.css sha256 | `e9801af2e9ed44e9890f907dac76f6cf41b50a81860241aae99f67a35c250fe4` |
 | evidence-state.css sha256 | `512256b76184c0cce974f514d50e6e392ea2721fb7843819c6422c5c71f2e2cb` |
-| review-semantics.css sha256 | `1d190b8e824037009660273edee35ee332fbc97af76811f2e119cf0dcfde2a24` |
+| review-semantics.css sha256 | `ee2cc1fb0de5be8d396a698010634be311efd168e9f1c25a485264a9b4750ede` |
 
 **Created 2026-09-25 at U6.** The design-system-ASK document register: the four modules the owner's sealed-use rule inlines after the
 foundation, in this order: `surface-panel.css`, `surface-text-link.css`, `surface-document.css`, `surface-treatments.css`. They are
 copied verbatim from the commit above. `surface-document-overflow.js` is not copied: a sealed review document carries no script.
+
+**Re-sync 2026-12-18 (`89397df` → `633c187`).** Only `review-semantics.css` changes. #248 documents the inspectable decision node in interactive diagrams.
+#264 gives the opening annotation row of a list item a full-width inline flex box to keep the review label compact beside the native marker in WebKit.
+The other six files are byte-identical at both commits.
+Existing sealed artifacts retain their original pins.
 
 **Re-sync 2026-11-25 (`aa7bfb0` → `89397df`; one register module and three semantic-state modules change):**
 crosses the owner events **#231–#237**. **#231** changes the owner's rendered checker, which package review runs by reference at
