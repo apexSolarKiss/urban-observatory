@@ -1159,6 +1159,7 @@ button.surface-mark[data-surface-nav-pointer-focus]:focus-visible {
 }
 .surface-nav-row {
   display: block;
+  overflow-wrap: anywhere; /* A deep label must not widen the grid that centers the handle. */
   font-family: var(--font-mono);
   font-size: var(--fs-small);
   font-weight: var(--fw-light);

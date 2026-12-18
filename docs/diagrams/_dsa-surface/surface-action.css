@@ -1,5 +1,5 @@
 /* ============================================================
-   surface-action.css — the shared compact-action visual contract
+   surface-action.css — shared compact commands, persistent choices and native select faces
 
    An OPT-IN live-surface visual rule under Foundations, and the sibling of
    surface-panel.css on the action axis. That module owns the container a
@@ -10,15 +10,19 @@
    version defensible where it stood. That is precisely why the grammar belongs
    above all of them rather than inside any one.
 
-   Presentation and interaction only. It owns no markup, no semantics, no
-   destination, and no row layout, and it ships no template, catalog card, or
-   generated preview.
+   These opt-in roles share one glass face. .surface-action navigates or acts.
+   A button.surface-choice exposes its current state with aria-pressed. For
+   native radio and checkbox choices use:
+     <label class="surface-choice-label">
+       <input type="radio" name="view"><span class="surface-choice">…</span>
+     </label>
+   The input owns selection and focus; its adjacent span paints them.
+   select.surface-select styles a single-value native menu's closed face.
+   The host supplies its options, group behavior and current value.
 
    WHAT IT DOES NOT OWN, deliberately:
 
-     element type      <a> or <button> — the consumer decides whether the
-                       control navigates or acts, and the contract styles
-                       either without changing what it is
+     action element    <a> for navigation or <button> for a command
      destination/copy  the consumer's
      row layout        placement, gap, and vertical rhythm stay with the
                        consuming card or band. Action rows legitimately differ
@@ -28,8 +32,8 @@
                        around them.
      placement         inside a panel, outside one, several, one, or none
 
-   NOT for: full-panel links (a.surface-panel owns those), ordinary inline
-   text links (surface-text-link.css owns those), theme or mode selectors,
+   Other owners include full-panel links (a.surface-panel), ordinary inline
+   text links (surface-text-link.css), specialized theme controls,
    lightbox and gallery-overlay triggers, status notes, badges, or
    non-interactive labels. Being rectangular and
    clickable is not the same role. A lightbox or gallery-overlay trigger, or
@@ -127,11 +131,11 @@
    selected, current, filtered or error state, and a consumer must not use it as
    one. No non-text contrast claim is made for the edge in either state.
 
-   THREE GOVERNED POPULATIONS share this treatment — compact actions, FULL-PANEL
+   THREE GOVERNED POPULATIONS share this treatment — compact controls, FULL-PANEL
    LINKS (a.surface-panel), and objects that ADOPT THE EDGE BY CLASS
    (.surface-attention-edge) — with different ANATOMY:
 
-     compact action      the complete pill border
+     compact control     the pill border of the action, choice or select face
      full-panel link     the complete panel border, its ring composed with the
                          panel's resting --shadow-md rather than replacing it
      adopting object     its own border, a ring where a border would sit, or
@@ -140,7 +144,8 @@
    It names these three and no others. A bordered thing that might later become
    interactive does not inherit it by being interactive: it joins by adopting
    the class. Inert panels, unlinked diagram marks and persistent states do not
-   acquire it by analogy. A persistent emphasis carried BY a member of these
+   acquire it by analogy. A choice keeps its neutral check through attention.
+   A persistent edge emphasis carried BY a member of these
    populations is overwritten by this paint while the object is hovered or
    focused; it needs its own consumer composition rule.
 
@@ -239,7 +244,9 @@
    Requires colors_and_type.css. Layers on top of it and rebinds no token.
    ============================================================ */
 
-.surface-action {
+.surface-action,
+.surface-choice,
+.surface-select {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -274,11 +281,62 @@
    replace the paint, and these two remove what is left. Same contract, same
    pixels — the consumer keeps a real button where the control acts rather than
    navigates, instead of reaching for an anchor with no destination. */
-button.surface-action {
+button.surface-action,
+button.surface-choice {
   appearance: none;
   -webkit-appearance: none;
   margin: 0;
 }
+
+/* The native input covers the visible pill. Radio arrow keys and checkbox
+   Space stay with the browser. A disabled input keeps its check in the face. */
+.surface-choice-label {
+  position: relative;
+  display: inline-flex;
+  min-inline-size: 0;
+}
+.surface-choice-label > input {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.surface-choice-label > .surface-choice { flex: 1 1 auto; }
+.surface-choice {
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+.surface-choice::before {
+  /* The 1.25px round-stroke check uses the same mask technique as the
+     search clear mark. Its empty box reserves room and adds no spoken text. */
+  content: "";
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 6.2 4.5 9.1 10.5 2.9'/%3E%3C/svg%3E") center / 12px 12px no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 6.2 4.5 9.1 10.5 2.9'/%3E%3C/svg%3E") center / 12px 12px no-repeat;
+  opacity: 0;
+}
+button.surface-choice[aria-pressed="true"]::before,
+.surface-choice-label > input:checked + .surface-choice::before {
+  opacity: 1;
+}
+select.surface-select {
+  display: inline-block;
+  appearance: auto;
+  text-align: start;
+  max-inline-size: 100%;
+}
+.surface-choice-label > input:disabled,
+:is(.surface-select, .surface-choice):disabled,
+.surface-choice-label > input:disabled + .surface-choice { cursor: default; }
+:is(.surface-select, .surface-choice):disabled,
+.surface-choice-label > input:disabled + .surface-choice { opacity: .5; }
 
 /* Secondary is a FOREGROUND variant, never a second geometry. Two controls
    sitting in one row are the same kind of object at two priorities; giving the
@@ -289,10 +347,9 @@ button.surface-action {
 /* The SHARED paint. One declaration for both states, so they cannot drift apart
    and neither can win the other's edge. An object that adopts the edge by class
    joins the same declaration rather than a copy of it. */
-.surface-action:hover,
-.surface-action:focus-visible,
-.surface-attention-edge:hover,
-.surface-attention-edge:focus-visible {
+:is(.surface-action, .surface-attention-edge):is(:hover, :focus-visible),
+:is(.surface-choice, .surface-select):where(:enabled):is(:hover, :focus-visible),
+:where(.surface-choice-label > input:enabled):is(:hover, :focus-visible) + .surface-choice {
   border-color: var(--ask-emphasis-magenta);
   box-shadow: 0 0 0 0.5px var(--ask-emphasis-magenta);
 }
@@ -300,15 +357,13 @@ button.surface-action {
    shared rule's own specificity (0,2,0) rather than raising it, so a consumer's
    theme rule is not outranked by this module; source order is what makes them
    apply. It also covers .theme-dark on the control itself. */
-.surface-action:hover:where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *),
-.surface-action:focus-visible:where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *),
-.surface-attention-edge:hover:where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *),
-.surface-attention-edge:focus-visible:where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *) { box-shadow: none; }
+:is(.surface-action, .surface-attention-edge):is(:hover, :focus-visible):where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *),
+:is(.surface-choice, .surface-select):where(:enabled):is(:hover, :focus-visible):where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *),
+:where(.surface-choice-label > input:enabled):is(:hover, :focus-visible) + .surface-choice:where(:root[data-theme="dark"] *, .theme-dark, .theme-dark *) { box-shadow: none; }
 @media (prefers-color-scheme: dark) {
-  .surface-action:hover:where(:root:not([data-theme="light"]):not([data-theme="dark"]) *),
-  .surface-action:focus-visible:where(:root:not([data-theme="light"]):not([data-theme="dark"]) *),
-  .surface-attention-edge:hover:where(:root:not([data-theme="light"]):not([data-theme="dark"]) *),
-  .surface-attention-edge:focus-visible:where(:root:not([data-theme="light"]):not([data-theme="dark"]) *) { box-shadow: none; }
+  :is(.surface-action, .surface-attention-edge):is(:hover, :focus-visible):where(:root:not([data-theme="light"]):not([data-theme="dark"]) *),
+  :is(.surface-choice, .surface-select):where(:enabled):is(:hover, :focus-visible):where(:root:not([data-theme="light"]):not([data-theme="dark"]) *),
+  :where(.surface-choice-label > input:enabled):is(:hover, :focus-visible) + .surface-choice:where(:root:not([data-theme="light"]):not([data-theme="dark"]) *) { box-shadow: none; }
 }
 
 /* The limbs that are NOT shared. The opacity drop is hover's, and it belongs to
@@ -320,7 +375,25 @@ button.surface-action {
 .surface-action:hover { opacity: 0.92; text-decoration: none; }
 .surface-action:active { transform: scale(0.97); }
 .surface-action:focus-visible,
+.surface-choice:focus-visible,
+.surface-select:focus-visible,
 .surface-attention-edge:focus-visible { outline: none; }
+
+@media (forced-colors: active) {
+  /* In forced colors the shared box shadow can be suppressed. Keep focus
+     on the visible face and its selection check in system colors. */
+  :is(.surface-choice, .surface-select):focus-visible,
+  .surface-choice-label > input:focus-visible + .surface-choice {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+  .surface-choice::before {
+    forced-color-adjust: none;
+    color: ButtonText;
+  }
+  button.surface-choice:disabled::before,
+  .surface-choice-label > input:disabled + .surface-choice::before { color: GrayText; }
+}
 
 /* A BORDERLESS adopting object. Its border-color changes paint nothing, so the
    edge is an inset 1px ring where a 1px border would sit, and the light ring
@@ -368,6 +441,6 @@ button.surface-action {
    and focus paint still applies, without animation. An adopting object's motion
    is its own, under reduced motion too. */
 @media (prefers-reduced-motion: reduce) {
-  .surface-action { transition: none; }
+  .surface-action, .surface-choice, .surface-select { transition: none; }
   .surface-action:active { transform: none; }
 }

@@ -6,11 +6,11 @@ Generated snapshot. Do not hand-edit. Refreshed only by the procedure in
 | Field | Value |
 | --- | --- |
 | upstream | https://github.com/apexSolarKiss/design-system-ASK.git |
-| commit | `89397df24550bd5c7f1d64d1c8a8b46143c0219f` |
-| short | `89397df` |
-| commit date | `2026-11-25 19:25:16 -0800` |
-| commit subject | `feat: approved fill inks + traffic-light semantic coherence (Spectral v2.0, Evidence v0.5, Criterion v0.3, Review v0.4) (#237)` |
-| synced at | `2026-11-25` |
+| commit | `633c187df3715e1d226a400175817da6728a50c7` |
+| short | `633c187` |
+| commit date | `2026-12-17 11:33:20 -0800` |
+| commit subject | `Merge pull request #279 from apexSolarKiss/codex/surface-shell-deep-navigation-wrap` |
+| synced at | `2026-12-18` |
 | consuming project | `urban-observatory` |
 | files copied | `colors_and_type.css`, `fonts/InterVariable.woff2`, `fonts/InterVariable-Italic.woff2`, `fonts/JetBrainsMono.woff2`, `fonts/JetBrainsMono-Italic.woff2`, `assets/logo-ASK.svg` |
 | colors_and_type.css sha256 | `5aceed44caea4a7643de432deb4370ce43a848a16e5e75ddcfb5a6bb93f62481` |
@@ -19,6 +19,9 @@ Generated snapshot. Do not hand-edit. Refreshed only by the procedure in
 | fonts/JetBrainsMono.woff2 sha256 | `31ec365b93e4bad6f202ce23352a56d01ca4462b2afc782ed2cf6fa42ca9ac0e` |
 | fonts/JetBrainsMono-Italic.woff2 sha256 | `76a805b6ea613ce2e3973f1bac6fa29db23116b2881390b59247d22890844ecc` |
 | assets/logo-ASK.svg sha256 | `76babfb09522a9236f8ec43e7d72ce4c3f32be41982962cd14505493b7664e69` |
+
+**Re-sync 2026-12-18 (`89397df` → `633c187`).** The token stylesheet, four fonts and wordmark are byte-identical at both commits. The pin advances with `../_dsa-surface/`, where only `review-semantics.css` changes.
+Existing sealed artifacts retain their original pins.
 
 **Re-sync 2026-11-25 (`aa7bfb0` → `89397df`, `colors_and_type.css` only):** crosses the owner events **#231–#237**, of which two change a file in this snapshot, both in comment text only. **#233** (`00d8264`) says the reserved state values are reserved in the interface, and that an ASK-approved artwork palette may name one. **#237** (`89397df`) names each reserved value's family across the semantic systems, and leaves brown its value with no semantic assignment. No token value, selector, `@font-face` block or theme behavior changes, so the token CSS alone changes no render. The four fonts and the wordmark are **byte-identical** at both commits (same hashes). `colors_and_type.css` sha256 `4913d770…` → `5aceed44…`, 17,164 → 17,649 B. `../_dsa-surface/` moves to the same commit, with four of its files changed, and its entry records what an annotated render shows. **No frozen/sealed artifact regenerated**; renders made after this re-sync use the new pin.
 

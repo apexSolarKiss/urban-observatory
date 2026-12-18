@@ -49,7 +49,8 @@ docs/diagrams/
 ├── diagrams-chrome.js                             upstream responsive chrome (#169, #175) — loaded after the chrome markup, BEFORE the fit contract, verbatim, DO NOT EDIT
 ├── diagrams-fit.js                                upstream fit contract v3 (#77-#80, #169, #175) — loaded BEFORE the engine, verbatim, DO NOT EDIT
 ├── diagrams-pointer.js                            upstream shared pointer controller v2 (#173, #175) — loaded BEFORE the fit contract and the engine, verbatim, DO NOT EDIT
-├── diagrams-static-H-engine.js                    upstream engine (#175) — consumed verbatim, DO NOT EDIT
+├── diagrams-text-layout.js                        upstream text-layout helper v2.1.0 (#250) — loaded immediately BEFORE the engine, verbatim, DO NOT EDIT
+├── diagrams-static-H-engine.js                    upstream engine (#250) — consumed verbatim, DO NOT EDIT
 ├── diagrams.css                                   upstream style layer (#175) — consumed verbatim, DO NOT EDIT
 ├── export-png.js                                  upstream PNG export (static) — consumed verbatim, DO NOT EDIT
 ├── urban-observatory_architecture-tree.html       UO chrome (title · subtitle · stamp · legend)
@@ -70,7 +71,7 @@ diagrams (architecture tree, ontology) sit at top level and load
 `colors_and_type.css` + `diagrams.css`, then `surface-panel.css` →
 `surface-treatments.css` for the responsive chrome's About and Legend triggers;
 they load `diagrams-chrome.js` after the chrome markup, then `diagrams-pointer.js`,
-both before `diagrams-fit.js` and the engine. On a narrow or
+then `diagrams-fit.js`, `diagrams-text-layout.js` and the H engine. On a narrow or
 crowded canvas the caption and legend close behind those triggers beside or
 above the HUD and the header's subtitle and stamp move into About; one finger pans the
 drawing from anywhere on it, two pinch the drawing rather than the page, and the
@@ -121,9 +122,10 @@ State; **color encodes state only**.
 - **Light + dark both work** (verified for the architecture tree, both themes).
 - **Pin:** see [`_dsa-tokens/MANIFEST.md`](_dsa-tokens/MANIFEST.md) for the current
   upstream pin (single source of truth — this README does not duplicate fast-aging pin state).
-- **Renderer generation.** The current diagram renderer contract runs through design-system #175
-  for the fit helper, the H engine, the static style layer, the responsive chrome and the shared
-  pointer controller (the static pages' copy and the interactive spine's): the H engine requires
+- **Renderer generation.** Both static diagrams use the H engine and its text-layout helper
+  from design-system #250. They keep the cascade layout. The fit helper, static style layer,
+  responsive chrome and both copies of the shared pointer controller run through #175.
+  The H engine requires
   the fit helper at its v3 contract (balanced vertical placement and compact clearance, building
   on the panel-aware fit of #77/#79 and the dynamic interaction floor of #78) and, like the
   interactive spine's engine, drives the shared pointer controller (v2). The static page exporter

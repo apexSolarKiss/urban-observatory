@@ -365,7 +365,7 @@ opt-in Review Semantics composition (`review-semantics.md`), adopted for
 presentation. UO's review anatomy (its parts, banners, table roles and domain
 vocabulary) stays `urban-observatory`'s own; annotation presentation and the
 scopes it draws are `design-system-ASK`'s. The renderer follows the composition
-as of `design-system-ASK` `89397df` (#237), the commit both snapshot manifests
+as of `design-system-ASK` `633c187` (#279), the commit both snapshot manifests
 pin. The re-sync that adopted it moved this repo's pin from `53fa86e` (#169) to
 `705a195` (#185) and crosses the owner's events #170 to #185, which
 `_dsa-surface/MANIFEST.md` records file by file: #170 to #177 change no
@@ -408,8 +408,11 @@ partially supported the yellow and weakened the orange; accepted and declined
 bind the foundation's green and red directly, at the values they had; and the
 fill inks change, which this renderer does not emit. The build's words follow:
 `state external` fails the build as an unknown word, and `evidence
-contradicted` is admitted. A
-review mark is the shared bordered label
+contradicted` is admitted. The refresh to `633c187` changes only
+`review-semantics.css` in the two snapshots. #248 documents inspectable
+decision nodes in interactive diagrams. #264 keeps the first review label
+compact beside a native list marker in WebKit. The annotation vocabulary
+stays the same. A review mark is the shared bordered label
 (#182); a judgment on whole blocks opens a labeled range with a scope rail
 (#183, #184); exact words take the scope underline, pending or decided, and a
 whole list item can be its own range (#185). The three semantic-state modules,

@@ -21,7 +21,11 @@
         request. It owns no evidence judgment, no authority and no workflow.
         Outside a reviewed document's annotation, its decision record shows
         one decision on its own: as a panel in a summary or board, or as a
-        decision node in a diagram. Its module also carries the document
+        decision node in a diagram; and an interactive diagram that admits
+        Review State may show a decision by its own mark, an inspectable
+        decision node that carries none of this module's classes, whose
+        record its inspector shows whole as a panel (v0.5, DECISION RECORD,
+        below). Its module also carries the document
         marks for the other two state axes (facet 2).
      2  ANNOTATION // the inert marks, items, rows, lists, ranges, passage
         marks and notes that attach review, evidence, state and basis to the
@@ -32,7 +36,9 @@
    .doc-annotation-note, .doc-annotation-item, .doc-annotations,
    .doc-annotation-list and .doc-annotation-range, and the decision record's
    .review-record and .review-record-outcome, which are never elements of that
-   composition. A
+   composition. The inspectable decision node's bounds bind the interactive
+   diagram that admits Review State, today diagram-interactive-radial, whose
+   own tests judge them; its node carries none of this module's classes. A
    data-review, data-evidence or data-state attribute alone opts nothing in
    and paints nothing. Evidence State and Spectral State presentations
    authored outside this composition, such as a consumer's own evidence
@@ -64,7 +70,34 @@
    metadata item, never with a state square; outside it a neutral
    Source // External label may sit beside whatever state the item asserts.
 
-   STATUS: v0.4 // direct physical bindings and the contradicted mark
+   STATUS: v0.5 // the inspectable decision node (2026-11-28). A shown
+   decision may also be shown on the map of an interactive diagram that
+   admits Review State, today diagram-interactive-radial, as an inspectable
+   decision node: the diagram's own mark, which carries none of this
+   module's classes, while its record is shown whole as this module's panel
+   in the diagram's inspector. The node is a wordless shape filled in its
+   role's value through FILL PAINT, with no text and so no ink; the diagram
+   may key Correction requested apart from Proposed, with a key row and a
+   word of its own in Proposed's paint. Every way the diagram reaches a node
+   only reads its record: hovering it previews the record in the inspector
+   wherever the inspector is open (hover never opens a folded sheet), and
+   selecting it, by a pointer, the keyboard or the chooser, a search
+   result, an arrival at its address, a reference in the inspector or the
+   page's own call, opens the record there. None of them accepts, declines,
+   proposes, signs or otherwise changes the decision, and the diagram offers
+   no control that does. The panel is headed by the node's label and
+   identifier, so node and panel name one record; C18 checks it as any
+   panel. The diagram refuses an inspector its host's markup closes to a
+   reader, a closed <details> around it included, refuses a record whose
+   object, actor, scope or condition holds no letter or number, and names
+   review-semantics.css where its role values do not resolve. None draws no
+   record: the node keeps the diagram's structural wash, with no word and
+   no key row, and the inspector says No decision recorded. The inert node
+   (data-record-presentation="node" in a static figure), the panel, the
+   annotation composition, the role values and inks and every rule in this
+   file are unchanged.
+
+   v0.4 // direct physical bindings and the contradicted mark
    (2026-11-25). Accepted and declined bind the foundation's green and red
    directly, not through Spectral State's earned and deflated; their values
    are unchanged. The evidence dot admits Evidence State v0.5's contradicted,
@@ -183,6 +216,26 @@
                               full fill, on the record itself in HTML or on
                               the one .surface-fill shape inside an SVG
                               g.review-record, its words in .surface-fill-ink
+                     An interactive diagram that admits Review State may also
+                     show a decision by a mark of its own, an inspectable
+                     decision node, which is neither presentation: never a
+                     .review-record, never declared with
+                     data-record-presentation, and carrying none of this
+                     module's classes. It is a wordless shape filled in the
+                     role's value through FILL PAINT, with no text and so no
+                     ink; the diagram may key Correction requested apart
+                     from Proposed, in Proposed's paint. Hover previews its
+                     record in the diagram's inspector wherever the inspector
+                     is open, never opening a folded sheet, and selection, by
+                     any input, opens it there, whole, as a panel headed by
+                     the node's label and identifier: a .review-record with
+                     data-review its role (proposed for a correction
+                     requested) and no data-record-presentation. Neither
+                     ever accepts, declines, proposes, signs or otherwise
+                     changes the decision, and the diagram offers no control
+                     that does. None draws no record: the node keeps the
+                     diagram's structural wash, with no word and no key row,
+                     and the inspector says No decision recorded
      owner           this module for the record's color: the role's value as
                      --review-record-color, bound on .review-record, which a
                      panel draws as its perimeter, --surface-perimeter-color,
@@ -508,7 +561,10 @@
    roles; a node's place in a diagram, its one filled shape in the role's
    value and its words in the role's ink. It proves that a record
    names an object, an actor and a scope, not that they are the right ones
-   or that the decision was made.
+   or that the decision was made. An inspectable decision node is no
+   .review-record, so C18 does not judge it; the panel its diagram's
+   inspector shows is one, judged as any panel, and the diagram's own tests
+   judge the node.
    C12 never judges semantic assignment, whether an item's role is the right
    one, or scope: a pass does not show that a range was opened wherever a
    judgment needed one or that it holds the right blocks. A review row left
@@ -642,6 +698,13 @@
   align-items: baseline;
   gap: var(--space-1) var(--space-5);
   margin: 0;
+}
+/* Give the native list marker the opening row's baseline. With a block flex
+   row, WebKit adds the marker's body leading inside the first review label.
+   Keep the row full-width so the item's prose still starts below it. */
+li.doc-annotation-range > .doc-annotations:first-child {
+  display: inline-flex;
+  inline-size: 100%;
 }
 /* In a table cell the row shares the cell's first baseline. */
 :where(td, th) > .doc-annotations { display: inline-flex; vertical-align: baseline; }
