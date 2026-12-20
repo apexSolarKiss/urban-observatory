@@ -5,9 +5,9 @@ This repo's `AGENTS.md` is a **resolved carrier**: the shared execution protocol
 <!-- BEGIN carrier-metadata -->
 CARRIER_TYPE: resolved-local
 SHARED_BLOCK_SOURCE: apexSolarKiss/control-surface/protocol/AGENTS.shared.md
-SHARED_BLOCK_PIN: 138225471d2f36e6307e340fa8d9d84496c77010
+SHARED_BLOCK_PIN: 96079e72a8a777f4ff59b729a36c105f9ca36440
 PROFILES: [advisor-project-surface]
-GRANT_FRAGMENT: standing-upstream-conformance-grant@138225471d2f36e6307e340fa8d9d84496c77010
+GRANT_FRAGMENT: standing-upstream-conformance-grant@96079e72a8a777f4ff59b729a36c105f9ca36440
 OPERATING_SURFACE: separately-operated
 <!-- END carrier-metadata -->
 
@@ -328,6 +328,12 @@ Before the cutover, list:
 **Post-cutover fail-closed claims apply §Verification Claims and Evidence Boundaries.** "No stale references remain" is a claim about what was scanned. Name the exact carrier set tested, or the result will be read as broader evidence than the check supports.
 
 **Per-line disposition, never a blanket swap.** A current locator tells the reader where to find a retained artifact — update it. A historical record states where something lived at event time — leave it. A line doing both keeps its narrative and gets its locator corrected, or states both paths explicitly. Ambiguous function stops for an ASK ruling rather than a guess.
+
+**Identity and operating model.** Treat a change of public identity or standing operating model as a migration even when no path changes. Before execution, enumerate where people encounter the changed claim and what can reproduce it. Include independently editable fields, hosted labels, reusable sources, generated output, mirrors, examples owned elsewhere and relevant local bindings. Identify protected history and compatibility requirements.
+
+Before claiming completion, independently reconstruct the affected set from the original intent and current owners. Compare that set with the execution list and inspect the result at its point of use. Where a source can reproduce the old claim, test its next output. State the boundary checked and disclose exclusions. Completed tasks alone cannot establish complete propagation.
+
+Keep each handoff, deferral and unverified use visible in the existing receipt with its owner, consequence, next check and evidence needed to close it. Record who narrowed the scope and why. A reviewer’s recommendation cannot silently retire an approved objective. A transfer stays open until its disposition is recorded. Respect existing access and write boundaries.
 
 **A migration is also an audit.** Reading every consumer may surface drift that predates the move — stale bases, retired conventions, or declarations that disagree with disk or Project UI. Record it as adjacent. Repair it only when the active scope explicitly authorizes that correction and the acting surface has write jurisdiction; otherwise flag or route it under §Cross-Surface Change Routing.
 
